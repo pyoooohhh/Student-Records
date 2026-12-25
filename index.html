@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/decemberExercise/studentRecords/style.css">
+</head>
+<body>
+  
+  <div class="container-inputs">
+    <input class="name-input" placeholder="Enter Name" onkeydown="handlekeyDown(event);">
+    <input class="age-input"type="number" placeholder="Enter your age" onkeydown="handlekeyDown(event);">
+    <label class="label-program"for="program">Select your Program:</label>
+    <select name="program"id="program" onkeydown="handlekeyDown(event);">
+      <option value="" selected disabled>Select Program</option>
+      <option value="BSCpE">Bachelor of Science in Computer Engineering(BSCpE)</option>
+      <option value="BSCE">Bachelor of Science in Civil Engineering(BSCE)</option>
+      <option value="BSECE">Bachelor of Science in Electronics Engineering(BSECE)</option>
+      <option value="BSIT">Bachelor of Science in Information Technology(BSIT)</option>
+    </select>
+    <button class="add-btn" onclick="recordProcess();">Add</button>
+  </div>
+  <div class="result"></div>
+  <script src="/decemberExercise/studentRecords/script.js"></script>
+</body>
+</html>

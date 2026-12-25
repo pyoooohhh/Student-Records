@@ -1,0 +1,103 @@
+body {
+  width: 100%;
+
+}
+
+.container-inputs {
+  display: grid;
+  grid-template-columns:   1fr 0.7fr auto 3fr auto;
+  width: 50%;
+  gap: 10px;
+}
+
+.label-program {
+  text-align: center;
+  justify-self: center;
+  white-space: nowrap;
+}
+
+.container-inputs > *:nth-child(1) {
+  background-color: lightblue;
+}
+
+.container-inputs > *:nth-child(2) {
+  background-color: lightgreen;
+}
+
+.container-inputs > *:nth-child(3) {
+  background-color: lightcoral;
+}
+
+.container-inputs > *:nth-child(4) {
+  background-color: lightyellow;
+}
+
+.result {
+  width: 50%;
+  margin-top: 20px;
+}
+
+.record-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.7fr) minmax(0, 1.5fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.result-name,
+.result-age,
+.result-program {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.delete-btn {
+  padding: 6px 10px;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  body {
+    width: auto;
+  }
+
+  .container-inputs {
+    width: 100%;
+    grid-template-columns: 1fr 0.7fr;
+  }
+
+  .label-program {
+    grid-column: 1 / -1;
+  }
+
+  #program {
+    grid-column: 1 / -1;
+  }
+
+  .add-btn {
+    grid-column: 1 / -1;
+  }
+
+  .result {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .record-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.7fr) minmax(0, 1.5fr) 52px;
+    gap: 6px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .delete-btn {
+    width: 52px;
+    max-width: 52px;
+    box-sizing: border-box;
+    padding: 5px 3px;
+    font-size: 12px;
+  }
+}
